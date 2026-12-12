@@ -1,0 +1,8 @@
+{
+  "name": "sebra-md2pdf",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "playwright-core": "1.62.1"
+  }
+}
