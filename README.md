@@ -37,3 +37,14 @@ sus subcarpetas.
 ```bash
 .venv/bin/python -m unittest discover -s Tests -v
 ```
+
+## Licencia
+
+El código propio se distribuye bajo [MIT](LICENSE). Los componentes de
+terceros conservan sus respectivas licencias:
+
+| Componente | Licencia y origen |
+| --- | --- |
+| Mermaid 12.4.1 | [Licencia MIT del paquete distribuido](07_Codigo/vendor/licenses/mermaid-12.4.1.txt). Se incluye el bundle oficial de npm con sus avisos incorporados. La [licencia de Mermaid 11.17.2](07_Codigo/vendor/licenses/mermaid-11.17.2.txt) se conserva por la versión anterior del historial. |
+| Pygments 2.20.0 | [BSD-2-Clause](07_Codigo/vendor/licenses/pygments.txt). El CSS incluido se genera con el tema `friendly`. |
+| Playwright Core 1.62.1 | [Apache-2.0](https://github.com/microsoft/playwright/blob/main/LICENSE). Se instala mediante npm. |
